@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi, I'm Layan Khaldoon 👋</h1>
 
-<h3 align="center">Software Engineering Student | Aspiring Web Developer</h3>
+<h3 align="center">Software Engineering Student</h3>
 
 <p align="center">
   Software Engineering student at Al-Balqa Applied University,
